@@ -31,52 +31,52 @@
       {
         "id": "battery",
         "x": 136,
-        "y": 336
+        "y": 168
       },
       {
         "id": "cpu",
         "x": 0,
-        "y": 672
+        "y": 504
       },
       {
         "id": "gpu",
         "x": 160,
-        "y": 1176
+        "y": 672
       },
       {
         "id": "memoryUsed",
         "x": 320,
-        "y": 504
+        "y": 336
       },
       {
         "id": "wifi",
         "x": 0,
-        "y": 168
+        "y": 0
       },
       {
         "id": "network",
         "x": 0,
-        "y": 1344
+        "y": 840
       },
       {
         "id": "storage",
         "x": 0,
-        "y": 0
+        "y": 1344
       },
       {
         "id": "storageCapacity",
         "x": 296,
-        "y": 168
+        "y": 0
       },
       {
         "id": "calendar",
         "x": 320,
-        "y": 336
+        "y": 168
       },
       {
         "id": "weather",
         "x": 160,
-        "y": 840
+        "y": 1008
       }
     ]
   },
@@ -95,8 +95,8 @@
         "desktop": {
           "placementSpace": "screen",
           "screen": {
-            "xNorm": 0.037209302325581395,
-            "yNorm": 0.07222222222222222
+            "xNorm": 0.03488372093023256,
+            "yNorm": 0.07777777777777778
           },
           "wallpaper": {
             "xNorm": 0.5,
@@ -110,7 +110,7 @@
         "screenName": "",
         "sidebar": {
           "x": 136,
-          "y": 336
+          "y": 168
         },
         "desktop": {
           "placementSpace": "screen",
@@ -130,7 +130,7 @@
         "screenName": "",
         "sidebar": {
           "x": 0,
-          "y": 672
+          "y": 504
         },
         "desktop": {
           "placementSpace": "screen",
@@ -150,7 +150,7 @@
         "screenName": "",
         "sidebar": {
           "x": 160,
-          "y": 1176
+          "y": 672
         },
         "desktop": {
           "placementSpace": "screen",
@@ -170,7 +170,7 @@
         "screenName": "",
         "sidebar": {
           "x": 320,
-          "y": 504
+          "y": 336
         },
         "desktop": {
           "placementSpace": "screen",
@@ -190,7 +190,7 @@
         "screenName": "",
         "sidebar": {
           "x": 0,
-          "y": 168
+          "y": 0
         },
         "desktop": {
           "placementSpace": "screen",
@@ -210,7 +210,7 @@
         "screenName": "",
         "sidebar": {
           "x": 0,
-          "y": 1344
+          "y": 840
         },
         "desktop": {
           "placementSpace": "screen",
@@ -230,13 +230,13 @@
         "screenName": "",
         "sidebar": {
           "x": 0,
-          "y": 0
+          "y": 1344
         },
         "desktop": {
           "placementSpace": "screen",
           "screen": {
-            "xNorm": 0.5,
-            "yNorm": 0.5
+            "xNorm": 0.05581395348837209,
+            "yNorm": 0.37777777777777777
           },
           "wallpaper": {
             "xNorm": 0.5,
@@ -250,7 +250,7 @@
         "screenName": "",
         "sidebar": {
           "x": 296,
-          "y": 168
+          "y": 0
         },
         "desktop": {
           "placementSpace": "screen",
@@ -270,7 +270,7 @@
         "screenName": "",
         "sidebar": {
           "x": 320,
-          "y": 336
+          "y": 168
         },
         "desktop": {
           "placementSpace": "screen",
@@ -290,13 +290,13 @@
         "screenName": "",
         "sidebar": {
           "x": 160,
-          "y": 840
+          "y": 1008
         },
         "desktop": {
           "placementSpace": "screen",
           "screen": {
-            "xNorm": 0.5,
-            "yNorm": 0.5
+            "xNorm": 0.01627906976744186,
+            "yNorm": 0.06111111111111111
           },
           "wallpaper": {
             "xNorm": 0.5,
