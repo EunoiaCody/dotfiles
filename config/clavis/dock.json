@@ -26,6 +26,10 @@
     {
       "kind": "app",
       "desktopId": "kitty"
+    },
+    {
+      "kind": "app",
+      "desktopId": "steam"
     }
   ]
 }

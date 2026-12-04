@@ -23,6 +23,7 @@ return {
 					lua = "cd $dir && lua",
 					sh = "cd $dir && bash",
 					vue = "cd $dir && npm run dev $end",
+					zig = "cd $dir && zig run",
 				},
 			})
 		end,
