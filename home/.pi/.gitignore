@@ -1,5 +1,14 @@
-# pi-agent — ignore runtime data, keep only config files
+# pi-agent — 只保留配置类内容，忽略所有运行时/私有数据
+agent/sessions/
 agent/auth.json
+agent/byok.json
+agent/byok.json.bak-*
+agent/models.json
 agent/models-store.json
 agent/settings.json
-agent/sessions/
+agent/*.bak
+agent/*.bak-*
+agent/git/
+agent/npm/
+plan/
+.pi/
