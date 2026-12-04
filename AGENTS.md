@@ -143,6 +143,15 @@ python3 install.py --skip quickshell
 Both iterate the same hardcoded lists — **`CONFIG_DIRS` in both scripts, `COMPONENT_SPECS`
 in `install.py`** — so a new tool must be added in all three places (see [Known Gaps](#known-gaps--gotchas)).
 
+`~/.pi` is the one exception to wholesale copy: both scripts define an identical
+`pi_excluded()` (kept in sync with the two `.gitignore` files) so only *config* travels —
+`extensions/`, `skills/`, `themes/`, `guard-allowlist.json`, `trust.json`. Never synced:
+`agent/sessions/`, `auth.json`, `byok.json`, `models.json`, `models-store.json`,
+`settings.json`, `agent/git|npm/`, `plan/`, `*.bak`. `sync` mirrors with that filter;
+`restore` **merges** (per-file, backing up only overwritten files to `~/.pi.bak`) so a
+second machine's sessions and API keys survive a restore. Add new private paths to
+`pi_excluded()` in **both** scripts plus both `.gitignore` files.
+
 ### Reload after editing
 ```bash
 systemctl --user restart quickshell-init.service   # Clavis / the shell
@@ -402,11 +411,12 @@ MIT / GPL-3.0**: any redistribution must keep `config/quickshell/LICENSE` and th
 
 ## Known Gaps & Gotchas
 
-1. **`home/.pi/agent/byok.json` is tracked and contains a non-empty `apiKey`.** Untrack it
-   and rotate the key; add it to `.gitignore` (auth/models-store/settings/sessions already are).
-2. **`sync-config.sh` deletes `config/<dir>` before checking the source exists.** Stale
-   entries in `CONFIG_DIRS` (currently `vscode`, which no longer exists) silently delete
-   repo content. Remove entries when a tool is dropped.
+1. **`home/.pi/agent/byok.json` used to be tracked with a live `apiKey` and is still in git
+   history.** It is untracked and ignored now — rotate that key and, if the history must be
+   clean, rewrite it (`git filter-repo`) before publishing.
+2. **Stale `CONFIG_DIRS` entries.** `vscode` is still listed but no longer exists; the
+   source check now runs *before* the delete, so it only warns instead of wiping
+   `config/vscode`. Remove entries when a tool is dropped.
 3. **`install.py` is missing `cava`, `imv`, `zellij`** although `sync-config.sh` /
    `restore-config.sh` handle them — the installer can't select them.
 4. **`start-quickshell.sh` hardcodes `/home/eunoia`** in `QML2_IMPORT_PATH` and
